@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Planejamento Estratégico de Marca - Artista de Milhões</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <style>
+        :root {
+            --bg-color: #1a1a1a;
+            --card-color: #2c2c2c;
+            --primary-text: #ffffff;
+            --secondary-text: #b3b3b3;
+            --accent-color: #e4c59a; /* Um tom de dourado/rosé */
+            --border-color: #444444;
+        }
+        html {
+            scroll-behavior: smooth;
+        }
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: var(--bg-color);
+            color: var(--primary-text);
+            margin: 0;
+            padding-top: 80px; /* Espaço para o header fixo */
+        }
+        header {
+            background-color: rgba(44, 44, 44, 0.9);
+            backdrop-filter: blur(10px);
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+            border-bottom: 1px solid var(--border-color);
+        }
+        nav {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0 20px;
+            height: 80px;
+        }
+        nav .logo {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--accent-color);
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            white-space: nowrap; /* Impede a quebra de linha */
+        }
+        nav ul {
+            list-style: none;
+            display: flex;
+            gap: 40px; /* Espaço maior por padrão */
+            margin: 0;
+            padding: 0;
+        }
+        nav a {
+            color: var(--primary-text);
+            text-decoration: none;
+            font-weight: 600;
+            transition: color 0.3s ease;
+        }
+        nav a:hover {
+            color: var(--accent-color);
+        }
+        main {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+        section {
+            padding: 60px 0;
+            border-bottom: 1px solid var(--border-color);
+        }
+        section:last-child {
+            border-bottom: none;
+        }
+        h1, h2 {
+            text-align: center;
+            font-weight: 700;
+            margin-bottom: 40px;
+        }
+        h1 {
+            font-size: 2.8rem;
+            color: var(--accent-color);
+        }
+        h2 {
+            font-size: 2.2rem;
+        }
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+        .card {
+            background-color: var(--card-color);
+            padding: 30px;
+            border-radius: 12px;
+            border: 1px solid var(--border-color);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+        }
+        .card i {
+            font-size: 2.5rem;
+            color: var(--accent-color);
+            margin-bottom: 20px;
+        }
+        .card h3 {
+            font-size: 1.5rem;
+            font-weight: 600;
+            margin-top: 0;
+            margin-bottom: 15px;
+        }
+        .card p, .card li {
+            color: var(--secondary-text);
+            line-height: 1.8;
+        }
+        .card ul {
+            padding-left: 20px;
+        }
+        .citation {
+            font-size: 0.75rem;
+            color: #888;
+            font-style: italic;
+        }
+        .action-box {
+            background-color: var(--card-color);
+            border-left: 5px solid var(--accent-color);
+            padding: 30px;
+            border-radius: 8px;
+            text-align: center;
+        }
+        footer {
+            text-align: center;
+            padding: 40px 20px;
+            color: var(--secondary-text);
+            font-size: 0.9rem;
+        }
+
+        /* --- AJUSTE RESPONSIVO PARA O MENU --- */
+        @media (max-width: 1024px) {
+            nav ul {
+                gap: 20px; /* Diminui o espaço entre os itens do menu */
+            }
+            nav .logo, nav a {
+                font-size: 0.9rem; /* Diminui a fonte de tudo no menu */
+            }
+             nav .logo {
+                font-size: 1.2rem;
+            }
+        }
+        
+        @media (max-width: 768px) {
+            nav ul {
+                display: none; /* Esconde o menu em telas mobile - futuramente pode virar um menu hamburguer */
+            }
+        }
+
+    </style>
+</head>
+<body>
+
+    <header>
+        <nav>
+            <div class="logo"><i class="fas fa-star"></i> <span>Artista de Milhões</span></div>
+            <ul>
+                <li><a href="#fase1">Fase 1: Fundação</a></li>
+                <li><a href="#fase2">Fase 2: Conteúdo</a></li>
+                <li><a href="#fase3">Fase 3: Branding</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="intro">
+            <h1>Planejamento Estratégico de Marca e Conteúdo</h1>
+            <p style="text-align: center; max-width: 800px; margin: -20px auto 0 auto;">Uma proposta de construção de marca para cantora de sertanejo Vitoria, baseada nos princípios de psicologia, conexão e vendas da metodologia Máquina Milionária.</p>
+        </section>
+
+        <section id="fase1">
+            <h2><i class="fas fa-landmark"></i> Fase 1: A Fundação da Marca</h2>
+            <div class="grid">
+                <div class="card">
+                    <i class="fas fa-user-astronaut"></i>
+                    <h3>Avatar da Artista</h3>
+                    <p>Definição da persona pública da artista, sua história e seus valores. É a base para toda a comunicação.</p>
+                    <ul>
+                        <li>Qual sua História de Origem? Superação, sonho, reviravolta?</li>
+                        <li>Quais valores ela defende? Isso gera conexão profunda.</li>
+                        <li>Qual arquétipo ela representa? (Ex: A heroína, a festeira, a mulher forte).</li>
+                    </ul>
+                </div>
+                <div class="card">
+                    <i class="fas fa-users"></i>
+                    <h3>Avatar do Fã</h3>
+                    <p>Definição do fã ideal para quem a artista canta, garantindo que a linguagem e os temas das músicas e redes sociais se conectem diretamente.</p>
+                    <ul>
+                        <li>Qual a idade, as dores e os sonhos desse fã?</li>
+                        <li>Que tipo de linguagem ele usa no dia a dia? A comunicação da artista deve ser um espelho.</li>
+                    </ul>
+                </div>
+                <div class="card">
+                    <i class="fas fa-gem"></i>
+                    <h3>"Jóia da Coroa" (Mecanismo Único)</h3>
+                    <p>O que torna a artista ÚNICA em um mercado competitivo. Este diferencial deve ser o centro de todo o branding.</p>
+                    <ul>
+                        <li>É o timbre de voz? O jeito de compor? Uma fusão de ritmos?</li>
+                        <li>Exemplo: "A única cantora sertaneja que fala sobre X" ou "A voz que transforma a sofrência em superação".</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section id="fase2">
+            <h2><i class="fas fa-bullhorn"></i> Fase 2: Estratégia de Produção de Conteúdo</h2>
+            <div class="grid">
+                <div class="card">
+                    <i class="fas fa-magnet"></i>
+                    <h3>Topo de Funil: Atração</h3>
+                    <p>Conteúdos de "Gancho" para alcançar o máximo de pessoas e atrair novos seguidores.</p>
+                    <ul>
+                        <li>Vídeos curtos e virais (Reels/TikTok) com refrões marcantes.</li>
+                        <li>Reações a vídeos de fãs cantando (estilo UGC).</li>
+                        <li>Memes e humor que se conectam com o Avatar do Fã.</li>
+                    </ul>
+                </div>
+                <div class="card">
+                    <i class="fas fa-heart"></i>
+                    <h3>Meio de Funil: Conexão</h3>
+                    <p>Conteúdo de Storytelling para aprofundar a relação com o público que já a descobriu.</p>
+                    <ul>
+                        <li>Vídeos contando a história por trás das músicas.</li>
+                        <li>Bastidores reais: vida na estrada, ensaios, composição.</li>
+                        <li>Sessões acústicas mostrando o talento de forma crua.</li>
+                    </ul>
+                </div>
+                <div class="card">
+                    <i class="fas fa-ticket-alt"></i>
+                    <h3>Fundo de Funil: Conversão</h3>
+                    <p>Conteúdo de Prova Social e Oferta para levar o fã a uma ação (shows, produtos).</p>
+                    <ul>
+                        <li>Vídeos de shows com o público cantando junto (Prova Social).</li>
+                        <li>Anúncios de agenda de shows com senso de urgência.</li>
+                        <li>Lançamento de mercadorias (camisetas, bonés) como parte da "tribo".</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section id="fase3">
+            <h2><i class="fas fa-palette"></i> Fase 3: Branding e Monetização</h2>
+            <div class="grid">
+                <div class="card">
+                    <i class="fas fa-signature"></i>
+                    <h3>Identidade Visual Consistente</h3>
+                    <p>O design precisa comunicar a identidade da marca definida na Fase 1. A paleta de cores, fontes e estilo devem ser os mesmos em todas as plataformas para criar reconhecimento.</p>
+                </div>
+                <div class="card">
+                    <i class="fas fa-camera-retro"></i>
+                    <h3>Fotografia Profissional</h3>
+                    <p>As fotos de divulgação precisam contar a história da artista. Cada ensaio deve ter um briefing claro, baseado no Avatar da Artista, para transmitir a emoção e o posicionamento corretos.</p>
+                </div>
+                <div class="card">
+                    <i class="fas fa-dollar-sign"></i>
+                    <h3>Funil de Monetização</h3>
+                    <p>As "ofertas" da artista devem ser claras:</p>
+                    <ul>
+                        <li><strong>Produto Principal:</strong> A Música (streams).</li>
+                        <li><strong>Oferta 1:</strong> Ingressos para shows.</li>
+                        <li><strong>Oferta 2:</strong> Mercadorias (camisetas, etc.).</li>
+                        <li><strong>Oferta High-Ticket:</strong> Parcerias com marcas.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section id="proximos-passos">
+            <div class="action-box">
+                <h2 style="color: var(--primary-text);">Ação Imediata Sugerida</h2>
+                <p>Começar pela <strong>Fase 1</strong>. Realizar um workshop de imersão com a artista para definir com clareza o Avatar dela e do fã. Essa clareza será a fundação para todas as decisões futuras de conteúdo, música e parcerias.</p>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Planejamento "Artista de Milhões" - Desenvolvido com base na metodologia Máquina Milionária.</p>
+    </footer>
+
+</body>
+</html>
